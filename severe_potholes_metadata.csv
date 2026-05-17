@@ -1,0 +1,31 @@
+image,lat,lon,severity,days_identified,maintenance_address,street_name,zone
+img_1723.jpg,28.7041,77.1025,Critical,5,PWD Office Delhi,Ring Road,North Delhi
+img_000222.jpg,28.6139,77.0266,Critical,8,Municipal Corp Delhi South,Noida Road,South Delhi
+img_004789.jpg,28.7041,77.1025,Severe,12,NDMC Office,Rajpath,Central Delhi
+img_1369.jpg,28.5244,77.1855,Critical,3,Noida Municipal Office,FNB Road,Noida
+img_001105.jpg,28.6129,77.2295,Critical,7,Delhi PWD Central,GT Road,East Delhi
+img_001244.jpg,28.7575,77.0984,Severe,6,New Delhi MCorp,Outer Ring Road,North Delhi
+img_001246.jpg,28.5941,77.1167,Severe,10,South Delhi Maintenance,Mehrauli Road,South Delhi
+img_001263.jpg,28.6505,77.2310,Critical,4,East Delhi Services,Yamuna Expressway,East Delhi
+img_001289.jpg,28.5355,77.3910,Critical,9,Noida Civic Centre,Sector 62,Noida
+img_001301.jpg,28.7245,77.1605,Severe,5,North Delhi Office,Vikas Marg,North Delhi
+img_001315.jpg,28.5535,77.2295,Critical,11,NDMC South,Safdarjung Road,South Delhi
+img_001319.jpg,28.6340,77.2250,Severe,6,East Delhi PWD,IP Extension,East Delhi
+img_001325.jpg,28.5456,77.1989,Critical,8,South Delhi Ops,AHS Road,South Delhi
+img_001333.jpg,28.7125,77.1789,Severe,4,North Delhi Bureau,Rohini Road,North Delhi
+img_001345.jpg,28.5678,77.3456,Critical,7,Noida Engineering Dept,Greater Noida Link,Noida
+img_001347.jpg,28.6800,77.1234,Severe,9,Central Delhi Services,Bahadur Shah Zafar Road,Central Delhi
+img_001361.jpg,28.5234,77.2156,Critical,5,South Delhi Maintenance Hub,Sangam Vihar Road,South Delhi
+img_001394.jpg,28.7456,77.0987,Severe,6,North Delhi Ops Centre,NH-1,North Delhi
+img_001399.jpg,28.6123,77.1989,Critical,10,East Delhi Services,Laxmi Nagar Road,East Delhi
+img_001405.jpg,28.5789,77.3567,Critical,3,Noida Works Dept,Sector 18,Noida
+img_001415.jpg,28.6890,77.2345,Severe,7,Delhi Traffic Control,Jangpura Road,East Delhi
+img_001430.jpg,28.5456,77.1234,Critical,8,South Delhi Bureau,Karol Bagh Road,South Delhi
+img_001432.jpg,28.7234,77.1567,Severe,5,North Delhi Maintenance,Pitampura Road,North Delhi
+img_001469.jpg,28.6534,77.2189,Critical,9,Central Delhi Office,Kasturba Nagar Road,Central Delhi
+img_001502.jpg,28.5678,77.0934,Severe,4,South Delhi Zone,Chhatarpur Road,South Delhi
+img_001506.jpg,28.7123,77.1890,Critical,6,North Delhi Works,Ashok Vihar Road,North Delhi
+img_001525.jpg,28.5945,77.3234,Critical,7,Noida Civic Authority,FNB Court Road,Noida
+img_001529.jpg,28.6789,77.1456,Severe,10,East Delhi Maintenance,Shakarpur Road,East Delhi
+img_001555.jpg,28.5567,77.2078,Critical,5,South Delhi Services,Vasant Kunj Road,South Delhi
+img_001589.jpg,28.7089,77.1234,Severe,8,North Delhi Centre,Rithala Road,North Delhi
